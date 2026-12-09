@@ -1,0 +1,7 @@
+{
+  "IDAMetadataDescriptorVersion": 1,
+  "loader": {
+    "name": "sct-nios2-elf",
+    "entryPoint": "sct_nios2_elf.py"
+  }
+}

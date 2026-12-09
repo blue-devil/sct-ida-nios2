@@ -1,0 +1,7 @@
+{
+  "IDAMetadataDescriptorVersion": 1,
+  "proc": {
+    "name": "sct-nios2",
+    "entryPoint": "sct-nios2.py"
+  }
+}
