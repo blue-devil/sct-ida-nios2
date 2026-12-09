@@ -1,4 +1,4 @@
-# SCT Nios II processor module for IDA Pro 9.5
+# SCT Nios II processor module for IDA Pro
 
 [![IDA Pro 9.5](https://img.shields.io/badge/IDA%20Pro-9.5-00599C?style=flat)][03]
 ![Nios II R1 + R2/CDX](https://img.shields.io/static/v1?label=Nios%20II&message=R1%20%2B%20R2%2FCDX&color=0071C5&style=flat)
